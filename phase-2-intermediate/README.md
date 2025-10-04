@@ -185,4 +185,7 @@ phase-2-intermediate/
 
 ---
 
-**Previous**: [Phase 1 - Basics](../phase-1-basics/README.md) | **Next**: [Phase 3 - Advanced](../phase-3-advanced/README.md)
+---
+
+**Navigation:**
+[🏠 Main Repository](../README.md) | **Previous:** [← Phase 1: Basics](../phase-1-basics/README.md) | **Next:** [Phase 3: Advanced →](../phase-3-advanced/README.md)
